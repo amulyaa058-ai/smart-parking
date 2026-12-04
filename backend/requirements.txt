@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pymongo
+mongomock
+pyjwt
+bcrypt
